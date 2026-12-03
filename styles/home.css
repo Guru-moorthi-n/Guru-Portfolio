@@ -133,10 +133,11 @@ body {
 
 .proff-text {
     font-weight: normal;
+    font-size: x-large;
 }
 
-#name,
-#Degree {
+#Degree,
+#name{
     text-align: center;
     margin: 2px 0 5px 0;
 }
